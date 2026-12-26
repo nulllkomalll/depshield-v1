@@ -1,0 +1,24 @@
+# DepShield Ignore Configuration
+# Internal, private, or organization-scoped packages listed here are skipped during AST scanning.
+
+ignored_packages:
+  pypi:
+    - internal_core
+    - acme_auth
+    - company_utils
+  npm:
+    - "@internal/ui-kit"
+    - "@acme/shared-types"
+
+ignored_namespaces:
+  - "@internal/"
+  - "@acme/"
+  - "internal_"
+
+ignored_paths:
+  - "tests/fixtures/**"
+  - "node_modules/**"
+  - ".venv/**"
+  - "venv/**"
+  - "dist/**"
+  - "build/**"
